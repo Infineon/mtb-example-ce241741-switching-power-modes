@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" xmlns:xlink="http://www.w3.org/1999/xlink" width="5.34544in" height="3.38899in" viewBox="0 0 384.872 244.007" xml:space="preserve" color-interpolation-filters="sRGB" class="st11" preserveAspectRatio="xMidYMid meet" zoomAndPan="magnify" version="1.1" contentScriptType="text/ecmascript" contentStyleType="text/css"><v:documentProperties v:langID="1033" v:metric="true" v:viewMarkup="false"/><style type="text/css" xml:space="preserve"><![CDATA[
+		.st1 {fill:none;stroke:#000000;stroke-width:0.75}
+		.st2 {fill:#000000;font-family:Source Sans Pro;font-size:1.00001em}
+		.st3 {font-size:1em}
+		.st4 {marker-end:url(#mrkr13-19);stroke:#000000;stroke-width:0.5}
+		.st5 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.16556291390728}
+		.st6 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st7 {fill:#000000;font-family:Source Sans Pro;font-size:0.75em}
+		.st8 {fill:#000000;stroke:#000000;stroke-width:0.24}
+		.st9 {fill:#000000;font-family:Source Sans Pro;font-size:0.833336em}
+		.st10 {fill:#000000;font-family:Source Sans Pro;font-size:0.666664em}
+		.st11 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+		]]></style><defs id="Markers"><g id="lend13"><path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none"/></g><marker id="mrkr13-19" class="st5" v:arrowType="13" v:arrowSize="2" v:setback="18.12" refX="-18.12" orient="auto" markerUnits="strokeWidth" overflow="visible" preserveAspectRatio="xMidYMid meet"><use xlink:href="#lend13" transform="scale(-6.04,-6.04) " xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"/></marker></defs><g v:mID="0" v:index="1" v:groupContext="foregroundPage"><title>Page-1</title><v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394"/><v:layer v:name="Connector" v:index="0"/><g id="group27-1" transform="translate(0.749894,-0.375)" v:mID="27" v:groupContext="group"><title>Sheet.27</title><g id="shape1-2" v:mID="1" v:groupContext="shape" transform="translate(138.748,-122.203)"><title>Round Corner Rectangle</title><desc>CPU Active mode</desc><v:userDefs>
+					<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+				</v:userDefs><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="219.67" width="64.9" height="48.6739"/><path d="M6.49 244.01 L58.41 244.01 A6.48974 6.48974 -180 0 0 64.9 237.52 L64.9 201.82 A6.48974 6.48974 -180 0 0         58.41 195.33 L6.49 195.33 A6.48974 6.48974 -180 0 0 0 201.82 L0 237.52 A6.48974 6.48974 -180 0 0 6.49         244.01 Z" class="st1"/><text x="5.27" y="216.07" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CPU Active <tspan x="17.92" class="st3" dy="1.2em">mode</tspan></text></g><g id="shape2-6" v:mID="2" v:groupContext="shape" transform="translate(138.748,-34.6237)"><title>Round Corner Rectangle.9</title><desc>DeepSleep mode</desc><v:userDefs>
+					<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+				</v:userDefs><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="226.757" width="64.9" height="34.5006"/><path d="M6.49 244.01 L58.41 244.01 A6.48974 6.48974 -180 0 0 64.9 237.52 L64.9 216 A6.48974 6.48974 -180 0 0 58.41         209.51 L6.49 209.51 A6.48974 6.48974 -180 0 0 -0 216 L0 237.52 A6.48974 6.48974 -180 0 0 6.49 244.01         Z" class="st1"/><text x="5.46" y="223.16" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>DeepSleep <tspan x="17.92" class="st3" dy="1.2em">mode</tspan></text></g><g id="shape3-10" v:mID="3" v:groupContext="shape" transform="translate(269.291,-37.7008)"><title>Round Corner Rectangle.10</title><desc>Hibernate mode</desc><v:userDefs>
+					<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+				</v:userDefs><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="226.757" width="64.9" height="34.5006"/><path d="M6.49 244.01 L58.41 244.01 A6.48974 6.48974 -180 0 0 64.9 237.52 L64.9 216 A6.48974 6.48974 -180 0 0 58.41         209.51 L6.49 209.51 A6.48974 6.48974 -180 0 0 -0 216 L0 237.52 A6.48974 6.48974 -180 0 0 6.49 244.01         Z" class="st1"/><text x="7.37" y="223.16" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Hibernate <tspan x="17.92" class="st3" dy="1.2em">mode</tspan></text></g><g id="shape4-14" v:mID="4" v:groupContext="shape" v:layerMember="0" transform="translate(164.111,-122.203)"><title>Dynamic connector</title><path d="M7.09 244.01 L7.09 288.03" class="st4"/></g><g id="shape5-20" v:mID="5" v:groupContext="shape" v:layerMember="0" transform="translate(209.783,-51.874)"><title>Dynamic connector.13</title><path d="M-6.14 244.01 L32.28 244.01 L32.28 171.78 L1.02 171.78" class="st4"/></g><g id="shape6-25" v:mID="6" v:groupContext="shape" v:layerMember="0" transform="translate(203.647,-146.54)"><title>Dynamic connector.6</title><path d="M0 244.01 L98.09 244.01 L98.09 309.29" class="st4"/></g><g id="shape7-30" v:mID="7" v:groupContext="shape" transform="translate(121.89,-93.4613)"><title>Sheet.7</title><desc>Short press</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="26.4256" cy="236.92" width="52.86" height="14.1732"/><rect x="0" y="229.834" width="52.8513" height="14.1732" class="st6"/><text x="5.09" y="239.62" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Short press</text></g><g id="shape8-33" v:mID="8" v:groupContext="shape" transform="translate(231.247,-144.826)"><title>Sheet.8</title><desc>Long press</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="24.8032" cy="236.92" width="49.61" height="14.1732"/><rect x="0" y="229.834" width="49.6063" height="14.1732" class="st6"/><text x="4.49" y="239.62" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Long press</text></g><g id="shape9-36" v:mID="9" v:groupContext="shape" v:layerMember="0" transform="translate(334.19,-54.9511)"><title>Dynamic connector.19</title><path d="M0 244.01 L27.43 244.01 L27.43 96.26 L-121.48 96.26" class="st4"/></g><g id="shape10-41" v:mID="10" v:groupContext="shape" transform="translate(96.0795,-227.622)"><title>Circle</title><v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs><path d="M0 238.34 A5.6693 5.6693 0 1 1 11.34 238.34 A5.6693 5.6693 0 0 1 0 238.34 Z" class="st8"/></g><g id="shape11-43" v:mID="11" v:groupContext="shape" v:layerMember="0" transform="translate(107.418,-233.291)"><title>Dynamic connector.21</title><path d="M0 244.01 L17.66 244.01 L17.66 259.25 L24.17 259.25" class="st4"/></g><g id="shape12-48" v:mID="12" v:groupContext="shape" transform="translate(0,-34.5305)"><title>Round Corner Rectangle.12</title><desc>CPU Sleep</desc><v:userDefs>
+					<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+				</v:userDefs><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="226.757" width="64.9" height="34.5006"/><path d="M6.49 244.01 L58.41 244.01 A6.48974 6.48974 -180 0 0 64.9 237.52 L64.9 216 A6.48974 6.48974 -180 0 0 58.41         209.51 L6.49 209.51 A6.48974 6.48974 -180 0 0 -0 216 L0 237.52 A6.48974 6.48974 -180 0 0 6.49 244.01         Z" class="st1"/><text x="6.54" y="230.36" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CPU Sleep</text></g><g id="shape13-51" v:mID="13" v:groupContext="shape" transform="translate(138.748,-185.446)"><title>Round Corner Rectangle.14</title><desc>Reset</desc><v:userDefs>
+					<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+					<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+					<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.090136762355814):1"/>
+					<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.090136762355813):1"/>
+				</v:userDefs><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="226.757" width="64.9" height="34.5006"/><path d="M6.49 244.01 L58.41 244.01 A6.48974 6.48974 -180 0 0 64.9 237.52 L64.9 216 A6.48974 6.48974 -180 0 0 58.41         209.51 L6.49 209.51 A6.48974 6.48974 -180 0 0 -0 216 L0 237.52 A6.48974 6.48974 -180 0 0 6.49 244.01         Z" class="st1"/><text x="18.54" y="230.36" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Reset</text></g><g id="shape14-54" v:mID="14" v:groupContext="shape" v:layerMember="0" transform="translate(138.748,-146.54)"><title>Dynamic connector.15</title><path d="M0 244.01 L-106.3 244.01 L-106.3 312.46" class="st4"/></g><g id="shape15-59" v:mID="15" v:groupContext="shape" transform="translate(64.8985,-144)"><title>Sheet.15</title><desc>Quick press</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="32.4492" cy="236.92" width="64.9" height="14.1732"/><rect x="0" y="229.834" width="64.8985" height="14.1732" class="st6"/><text x="10.66" y="239.62" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Quick press</text></g><g id="shape16-62" v:mID="16" v:groupContext="shape" v:layerMember="0" transform="translate(164.111,-185.446)"><title>Dynamic connector.16</title><path d="M7.09 244.01 L7.09 249.52" class="st4"/></g><g id="shape17-67" v:mID="17" v:groupContext="shape" v:layerMember="0" transform="translate(64.8985,-51.7808)"><title>Dynamic connector.18</title><path d="M0 244.01 L47.74 244.01 L47.74 171.68 L66.69 171.68" class="st4"/></g><g id="shape18-72" v:mID="18" v:groupContext="shape" transform="translate(64.8985,-54.5464)"><title>Sheet.18</title><desc>Any press</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="24.8032" cy="239.593" width="49.61" height="8.82844"/><rect x="0" y="235.179" width="49.6063" height="8.82844" class="st6"/><text x="6.83" y="242.29" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Any press</text></g><g id="shape19-75" v:mID="19" v:groupContext="shape" transform="translate(206.631,-125.413)"><title>Sheet.19</title><desc>Any press</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="24.8032" cy="239.593" width="49.61" height="8.82844"/><rect x="0" y="235.179" width="49.6063" height="8.82844" class="st6"/><text x="6.83" y="242.29" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Any press</text></g><g id="shape20-78" v:mID="20" v:groupContext="shape" transform="translate(57.1032,-226.488)"><title>Sheet.20</title><desc>Start</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="24.8032" cy="236.92" width="49.61" height="14.1732"/><rect x="0" y="229.834" width="49.6063" height="14.1732" class="st6"/><text x="14.5" y="239.92" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Start</text></g><g id="shape22-81" v:mID="22" v:groupContext="shape" transform="translate(226.205,-193.323)"><title>Sheet.22</title><desc>Automatically wakeup by WDT after about 5 seconds</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="56.126" cy="221.841" width="112.26" height="44.3323"/><rect x="0" y="199.675" width="112.252" height="44.3323" class="st6"/><text x="8.63" y="219.14" class="st7" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Automatically wakeup by <tspan x="6.06" class="st3" dy="1.2em">WDT after about 5 seconds</tspan></text></g><g id="shape24-85" v:mID="24" v:groupContext="shape" transform="translate(128.693,2.84217E-14)"><title>Sheet.24</title><desc>Quick press: &lt; 0.2 seconds Short press: ~ 1 seconds Long pres...</desc><v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/><v:textRect cx="52.2638" cy="228.275" width="104.53" height="31.4646"/><rect x="0" y="212.542" width="104.528" height="31.4646" class="st6"/><text x="4" y="221.07" class="st10" v:langID="1033"><v:paragraph/><v:tabList/>Quick press: &lt; 0.2 seconds<v:newlineChar/><tspan x="4" class="st3" dy="1.2em">Short press: ~ 1 seconds<v:newlineChar/></tspan><tspan x="4" class="st3" dy="1.2em">Long press: &gt; 2 seconds</tspan></text></g></g></g></svg>
